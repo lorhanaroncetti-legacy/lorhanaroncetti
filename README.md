@@ -10,7 +10,7 @@ Por aqui, compartilho o que construo e, principalmente, **o que aprendo no camin
 
 ### 🔭 Agora
 
-- Construindo o **Meu Élan**: agenda com confirmação automática pelo WhatsApp para profissionais de beleza.
+- Construindo o **Meu Élan**: agenda com confirmação automática pelo WhatsApp para quem trabalha com horário marcado.
 - Fundando a **Lunaris Code**: sites, apps e soluções de dados sob medida, 100% remoto.
 - Estudando Machine Learning.
 
