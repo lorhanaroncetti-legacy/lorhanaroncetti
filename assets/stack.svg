@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="204" viewBox="0 0 1204 204">
+<style>
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.chip{animation:pop .5s ease-out both}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.dot{animation:dot 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes dot{0%,100%{transform:scale(1)}50%{transform:scale(1.5)}}
+</style>
+<rect x="2" y="2" width="376" height="200" rx="16" fill="#FFFDF9" stroke="#EFE6D6" stroke-width="2"/>
+<circle class="dot" cx="30" cy="38" r="5" fill="#8C7FD9" style="animation-delay:0.0s"/>
+<text x="44" y="44" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E2E4A">Dados</text>
+<path class="tw" style="animation-delay:0s" d="M348 29 Q348 36 355 36 Q348 36 348 43 Q348 36 341 36 Q348 36 348 29Z" fill="#8C7FD9"/>
+<g class="chip" style="animation-delay:0.20s"><rect x="22" y="68" width="148" height="30" rx="15" fill="#E6E1FA"/>
+<text x="96.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">Microsoft Fabric</text></g>
+<g class="chip" style="animation-delay:0.32s"><rect x="178" y="68" width="81" height="30" rx="15" fill="#E6E1FA"/>
+<text x="218.5" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">PySpark</text></g>
+<g class="chip" style="animation-delay:0.44s"><rect x="267" y="68" width="74" height="30" rx="15" fill="#E6E1FA"/>
+<text x="304.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">Python</text></g>
+<g class="chip" style="animation-delay:0.56s"><rect x="22" y="110" width="52" height="30" rx="15" fill="#E6E1FA"/>
+<text x="48.0" y="130" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">SQL</text></g>
+<g class="chip" style="animation-delay:0.68s"><rect x="82" y="110" width="104" height="30" rx="15" fill="#E6E1FA"/>
+<text x="134.0" y="130" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">Databricks</text></g>
+<g class="chip" style="animation-delay:0.80s"><rect x="194" y="110" width="89" height="30" rx="15" fill="#E6E1FA"/>
+<text x="238.5" y="130" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">Power BI</text></g>
+<g class="chip" style="animation-delay:0.92s"><rect x="22" y="152" width="89" height="30" rx="15" fill="#E6E1FA"/>
+<text x="66.5" y="172" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4E44A0">Fivetran</text></g>
+<rect x="414" y="2" width="376" height="200" rx="16" fill="#FFFDF9" stroke="#EFE6D6" stroke-width="2"/>
+<circle class="dot" cx="442" cy="38" r="5" fill="#7DB07A" style="animation-delay:0.6s"/>
+<text x="456" y="44" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E2E4A">Apps</text>
+<path class="tw" style="animation-delay:1s" d="M760 29 Q760 36 767 36 Q760 36 760 43 Q760 36 753 36 Q760 36 760 29Z" fill="#7DB07A"/>
+<g class="chip" style="animation-delay:0.20s"><rect x="434" y="68" width="118" height="30" rx="15" fill="#E3F0DF"/>
+<text x="493.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B7A48">React Native</text></g>
+<g class="chip" style="animation-delay:0.32s"><rect x="560" y="68" width="59" height="30" rx="15" fill="#E3F0DF"/>
+<text x="589.5" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B7A48">Expo</text></g>
+<g class="chip" style="animation-delay:0.44s"><rect x="627" y="68" width="104" height="30" rx="15" fill="#E3F0DF"/>
+<text x="679.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B7A48">TypeScript</text></g>
+<rect x="826" y="2" width="376" height="200" rx="16" fill="#FFFDF9" stroke="#EFE6D6" stroke-width="2"/>
+<circle class="dot" cx="854" cy="38" r="5" fill="#E486A8" style="animation-delay:1.2s"/>
+<text x="868" y="44" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2E2E4A">Web &amp; APIs</text>
+<path class="tw" style="animation-delay:2s" d="M1172 29 Q1172 36 1179 36 Q1172 36 1172 43 Q1172 36 1165 36 Q1172 36 1172 29Z" fill="#E486A8"/>
+<g class="chip" style="animation-delay:0.20s"><rect x="846" y="68" width="74" height="30" rx="15" fill="#FBE3EC"/>
+<text x="883.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A84A70">Django</text></g>
+<g class="chip" style="animation-delay:0.32s"><rect x="928" y="68" width="104" height="30" rx="15" fill="#FBE3EC"/>
+<text x="980.0" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A84A70">PostgreSQL</text></g>
+<g class="chip" style="animation-delay:0.44s"><rect x="1040" y="68" width="67" height="30" rx="15" fill="#FBE3EC"/>
+<text x="1073.5" y="88" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A84A70">Azure</text></g>
+<g class="chip" style="animation-delay:0.56s"><rect x="846" y="110" width="74" height="30" rx="15" fill="#FBE3EC"/>
+<text x="883.0" y="130" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A84A70">Docker</text></g>
+<g class="chip" style="animation-delay:0.68s"><rect x="928" y="110" width="52" height="30" rx="15" fill="#FBE3EC"/>
+<text x="954.0" y="130" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A84A70">Git</text></g>
+</svg>

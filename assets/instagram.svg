@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72" role="img" aria-label="Instagram — @lorhanaroncetti.dev">
+<style>
+.tw{animation:tw 3s ease-in-out infinite;animation-delay:1.2s}@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+</style>
+<rect x="1" y="1" width="298" height="70" rx="35" fill="#FFFDF9" stroke="#EFE6D6" stroke-width="2"/>
+<circle cx="36" cy="36" r="22" fill="#FBE3EC"/>
+<rect x="26" y="26" width="20" height="20" rx="6" fill="none" stroke="#A84A70" stroke-width="2.2"/>
+<circle cx="36" cy="36" r="4.6" fill="none" stroke="#A84A70" stroke-width="2.2"/>
+<circle cx="41.6" cy="30.4" r="1.4" fill="#A84A70"/>
+<text x="70" y="31" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#E486A8">INSTAGRAM</text>
+<text x="70" y="51" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#2E2E4A">@lorhanaroncetti.dev</text>
+<path class="tw" d="M268 28 Q268 35 275 35 Q268 35 268 42 Q268 35 261 35 Q268 35 268 28Z" fill="#E486A8"/>
+</svg>
