@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Lorhana Roncetti — Engenheira de dados · Apps · Web" width="100%">
+  <img src="assets/banner.svg" alt="Lorhana Roncetti — Engenheira de dados · Sites · Apps" width="100%">
 </p>
 
 ### Oi, eu sou a Lorhana 🌙
